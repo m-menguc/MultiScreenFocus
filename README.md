@@ -1,13 +1,11 @@
 ## 🖥️ Multi-Screen Focus
 Smart Multi‑Monitor Dimming Utility for Windows
 <p align="left">
-<img src="https://img.shields.io/badge/version-1.0.0-blue.svg">
+<img src="https://img.shields.io/badge/version-1.1.0-blue.svg">
 <img src="https://img.shields.io/badge/platform-Windows-lightgrey.svg">
 <img src="https://img.shields.io/badge/license-Freeware-green.svg">
 </p>
-
 Multi-Screen Focus is a lightweight Windows utility that automatically dims your secondary displays when your mouse is not on them. Reduce eye strain, save energy, and stay focused with a clean UI and seamless background operation.
-
 <p align="center"><img width="520" height="150" alt="desktop_setup" src="https://github.com/user-attachments/assets/2d779101-02de-4406-8a12-95288a973da1" /></p>
 
 ## 📥 Download & Install
@@ -31,15 +29,19 @@ Multi-Screen Focus is a lightweight Windows utility that automatically dims your
 
 ## ✨ Features
 
-    Smart Motion Detection — Prevents dimming while videos or animations are active.
+    Smart Motion Detection — Full‑screen background motion checks prevent dimming while videos, streams, or animations are active anywhere on the display.
 
-    Per‑Monitor Control — Individual timeout & dimming settings with accordion UI.
+    Per‑Monitor Control — Individual timeout, dimming ratio, and smart detection settings with a clean accordion UI.
+    
+    Mixed‑DPI Multi‑Monitor Support — Accurate `PerMonitorV2` cursor tracking and overlay sizing across monitors with different Windows scaling (e.g., 4K @ 200% + 1080p @ 100%).
 
-    Live UI Updates — Adjust dimming in real time.
+    Live UI Updates — Adjust dimming ratio in real time while running.
 
-    Ghost Overlay — Click‑through, invisible to screen recorders & Snipping Tool.
+    Ghost Overlay — Click‑through dimming layer (`WS_EX_TRANSPARENT`) that stays invisible to screen recorders and Snipping Tool (`WDA_EXCLUDEFROMCAPTURE`).
+    
+    Display Hotplug & Single‑Instance — Automatically refreshes on monitor/resolution changes and prevents duplicate background instances.
 
-    Focus Assist Bypass — Does not trigger Windows DND or gaming mode.
+    Focus Assist Bypass — Does not trigger Windows Do Not Disturb or gaming mode.
 
     Auto‑Start — Optional tray‑only startup.
 
